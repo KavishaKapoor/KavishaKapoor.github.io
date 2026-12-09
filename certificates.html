@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Certificate Vault | Kavisha Kapoor</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/certificates-page.css" />
+  <link rel="stylesheet" href="css/modals.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <a href="index.html" class="logo">Portfolio<span>.</span></a>
+
+    <nav class="navbar" id="navbar">
+      <a href="index.html#home" class="nav-link">Home</a>
+      <a href="index.html#education" class="nav-link">Education</a>
+      <a href="index.html#experience" class="nav-link">Experience</a>
+      <a href="index.html#projects" class="nav-link">Projects</a>
+      <a href="certificates.html" class="nav-link active">Certificates</a>
+      <a href="index.html#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+        <i class="bx bx-sun" id="themeIcon"></i>
+      </button>
+      <a href="index.html" class="btn-resume-nav"><i class="bx bx-arrow-back"></i> Back to Portfolio</a>
+      <div class="bx bx-menu" id="menu-icon"></div>
+    </div>
+  </header>
+
+  <main class="cert-page-main">
+    <div class="cert-page-hero">
+      <div>
+        <span class="edu-badge">Verified Credentials &amp; Uploads</span>
+        <h1>Certificate <span>Vault</span></h1>
+        <p>
+          Explore my academic, technical, and AI certifications from Stanford University, IIT Madras, Microsoft / Edunet Foundation, Matsuo Iwasa Laboratory (Japan), and more—or upload new certificates directly into the gallery.
+        </p>
+      </div>
+      <div class="cert-hero-actions">
+        <button class="btn-box" id="openUploadModalBtn"><i class="bx bx-cloud-upload"></i> Upload Certificate</button>
+        <button class="btn-box btn-outline" id="exportCertsJsonBtn"><i class="bx bx-export"></i> Export Backup</button>
+      </div>
+    </div>
+
+    <!-- Filter & Search Controls -->
+    <div class="cert-controls">
+      <div class="search-box">
+        <i class="bx bx-search"></i>
+        <input type="text" id="certSearchInput" placeholder="Search by title, issuer, or skill..." />
+      </div>
+
+      <div class="filter-pills" id="certFilterPills">
+        <button class="pill active" data-filter="All">All</button>
+        <button class="pill" data-filter="AI & ML">AI &amp; ML</button>
+        <button class="pill" data-filter="Programming & Web">Programming &amp; Web</button>
+        <button class="pill" data-filter="Academic & Global">Academic &amp; Global</button>
+        <button class="pill" data-filter="Uploaded">My Uploads</button>
+      </div>
+    </div>
+
+    <!-- Certificates Grid -->
+    <div class="cert-vault-grid" id="certVaultGrid">
+      <!-- Populated by js/certificates.js -->
+    </div>
+  </main>
+
+  <!-- Upload Certificate Modal -->
+  <div class="modal-backdrop" id="uploadCertModal">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeModal('uploadCertModal')"><i class="bx bx-x"></i></button>
+      <h3><i class="bx bx-cloud-upload"></i> Add New Certificate</h3>
+      <form id="uploadCertForm" class="upload-form">
+        <div class="input-group">
+          <label>Certificate Title *</label>
+          <input type="text" id="newCertTitle" placeholder="e.g., Deep Learning Specialization" required />
+        </div>
+        <div class="input-group">
+          <label>Issuing Organization *</label>
+          <input type="text" id="newCertIssuer" placeholder="e.g., Coursera / IIT Madras" required />
+        </div>
+        <div class="form-row-2">
+          <div class="input-group">
+            <label>Year / Status *</label>
+            <input type="text" id="newCertYear" placeholder="e.g., 2026" required />
+          </div>
+          <div class="input-group">
+            <label>Category *</label>
+            <select id="newCertCategory">
+              <option value="AI & ML">AI &amp; ML</option>
+              <option value="Programming & Web">Programming &amp; Web</option>
+              <option value="Academic & Global">Academic &amp; Global</option>
+            </select>
+          </div>
+        </div>
+        <div class="input-group">
+          <label>Certificate Image (PNG / JPG / WebP)</label>
+          <input type="file" id="newCertFile" accept="image/*" />
+        </div>
+        <div class="input-group">
+          <label>Credential Verification URL (Optional)</label>
+          <input type="url" id="newCertLink" placeholder="https://..." />
+        </div>
+        <button type="submit" class="btn-box" style="width:100%; justify-content:center;">Save to Certificate Vault</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Lightbox Preview Modal -->
+  <div class="modal-backdrop" id="certViewerModal">
+    <div class="modal-card modal-large">
+      <button class="modal-close" onclick="closeModal('certViewerModal')"><i class="bx bx-x"></i></button>
+      <div id="certViewerBody"></div>
+    </div>
+  </div>
+
+  <footer class="last-text">
+    <p>Kavisha Kapoor — Certificate Vault · <a href="index.html" style="color:var(--main-color)">Return to Main Portfolio</a></p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/modals.js"></script>
+  <script src="js/certificates.js"></script>
+</body>
+</html>

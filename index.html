@@ -1,22 +1,712 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kavisha Kapoor</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kavisha Kapoor | Full-Stack &amp; AI/ML Developer Portfolio</title>
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Boxicons -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+
+  <!-- Typed.js -->
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+  <!-- Modular Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/modals.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
 </head>
 <body>
-    <header>
-        <h1>Kavisha Kapoor</h1>
-        <nav id="navbar">
-            <a href="#about">Home</a>
-            <a href="#about">About</a>
-            <a href="#services">Services</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+
+  <!-- ==================== HEADER / NAVBAR ==================== -->
+  <header class="header" id="header">
+    <a href="#home" class="logo">Portfolio<span>.</span></a>
+
+    <nav class="navbar" id="navbar">
+      <a href="#home" style="--i:1" class="nav-link active">Home</a>
+      <a href="#about" style="--i:2" class="nav-link">About</a>
+      <a href="#education" style="--i:3" class="nav-link">Education</a>
+      <a href="#experience" style="--i:4" class="nav-link">Experience</a>
+      <a href="#skills" style="--i:5" class="nav-link">Skills</a>
+      <a href="#projects" style="--i:6" class="nav-link">Projects</a>
+      <a href="#achievements" style="--i:7" class="nav-link">Achievements</a>
+      <a href="#contact" style="--i:8" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark and Light Mode" title="Toggle Dark/Light Mode">
+        <i class="bx bx-sun" id="themeIcon"></i>
+      </button>
+      <button class="btn-resume-nav" id="downloadResumeNav">
+        <i class="bx bx-download"></i> Resume
+      </button>
+      <div class="bx bx-menu" id="menu-icon"></div>
+    </div>
+  </header>
+
+  <!-- ==================== HOME / HERO SECTION ==================== -->
+  <section class="home" id="home">
+    <div class="home-content">
+      <h3>Hello, It's Me</h3>
+      <h1>Kavisha Kapoor</h1>
+      <h3>And I'm a <span class="multiple-text"></span></h3>
+      <p>
+        Dual-degree undergraduate pursuing <strong>B.Sc. in Data Science &amp; Applications at IIT Madras</strong> and
+        <strong>B.Tech in Computer Science &amp; Engineering at GMIU</strong>. Passionate about building intelligent
+        full-stack web systems, computer vision pipelines, and autonomous robotics solutions.
+      </p>
+
+      <div class="social-media">
+        <a href="https://linkedin.com" target="_blank" rel="noopener" style="--i:7" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+        <a href="https://github.com" target="_blank" rel="noopener" style="--i:8" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+        <a href="https://hackerrank.com" target="_blank" rel="noopener" style="--i:9" aria-label="HackerRank"><i class="bx bx-code-alt"></i></a>
+        <a href="mailto:kavisha.kapoor@example.com" style="--i:10" aria-label="Email"><i class="bx bxl-gmail"></i></a>
+      </div>
+
+      <div class="hero-cta-group">
+        <a href="#about" class="btn-box">More About Me</a>
+        <button class="btn-box btn-outline" id="downloadResumeHero">
+          <i class="bx bxs-file-pdf"></i> Download Resume
+        </button>
+        <a href="certificates.html" class="btn-box btn-secondary">
+          <i class="bx bx-certification"></i> Certificate Vault (6+)
+        </a>
+      </div>
+    </div>
+
+    <div class="home-img">
+      <div class="glowing-circle">
+        <span></span>
+        <span></span>
+        <div class="image-box">
+          <img id="heroAvatar" src="assets/images/profile-placeholder.svg" alt="Kavisha Kapoor" />
+          <label for="photoUpload" class="photo-edit-badge" title="Upload Your Portrait Photo">
+            <i class="bx bx-camera"></i> Update Photo
+          </label>
+          <input type="file" id="photoUpload" accept="image/*" hidden />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT SECTION ==================== -->
+  <section class="about" id="about">
+    <div class="about-img reveal">
+      <div class="glowing-circle small-circle">
+        <span></span>
+        <span></span>
+        <div class="image-box">
+          <img id="aboutAvatar" src="assets/images/profile-placeholder.svg" alt="Kavisha Kapoor" />
+        </div>
+      </div>
+    </div>
+
+    <div class="about-text reveal">
+      <h2>About <span>Me</span></h2>
+      <h4>Full-Stack &amp; AI/ML Developer!</h4>
+      <p>
+        I am a dedicated Computer Science &amp; Data Science dual-degree student combining strong algorithmic foundations
+        with hands-on software engineering. Currently working as a <strong>MERN Stack Developer Intern at OriginEdge Technologies</strong>,
+        I have built 6+ full-stack and AI-enabled web applications ranging from AI Travel Planners and Code Reviewers to
+        production facial-recognition gate pass systems.
+      </p>
+      <p>
+        Beyond software development, I co-founded <strong>KrishiMitra</strong> (seed-funded at Innovation Ignite), serve as
+        <strong>Secretary of AVASYA Society at IIT Madras</strong>, and actively contribute to open-source and autonomous robotics research.
+      </p>
+
+      <div class="about-highlights">
+        <div class="highlight-card">
+          <h3>6+</h3>
+          <p>AI &amp; Full-Stack Apps</p>
+        </div>
+        <div class="highlight-card">
+          <h3>8.21</h3>
+          <p>B.Tech CSE CGPA</p>
+        </div>
+        <div class="highlight-card">
+          <h3>Top 40</h3>
+          <p>Tetrathon 2026</p>
+        </div>
+      </div>
+
+      <div class="about-actions">
+        <button class="btn-box" id="openResumePreview">View Full Resume</button>
+        <a href="certificates.html" class="btn-box btn-outline">Browse Certificates</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== EDUCATION SECTION ==================== -->
+  <section class="education" id="education">
+    <h2 class="sub-title">My <span>Education</span></h2>
+
+    <div class="education-grid">
+      <div class="edu-card reveal">
+        <div class="edu-badge">2024 – Present</div>
+        <div class="edu-icon"><i class="bx bxs-graduation"></i></div>
+        <h3>B.Sc. in Data Science &amp; Applications</h3>
+        <h4>Indian Institute of Technology (IIT) Madras</h4>
+        <p class="edu-gpa">CGPA: <span>7.5 / 10</span></p>
+        <p class="edu-desc">
+          Focusing on statistical modeling, machine learning pipelines, data preprocessing, computational thinking, and scalable web applications. Active student leader in AVASYA Society, Paradox, and Kanha House WebOps.
+        </p>
+      </div>
+
+      <div class="edu-card reveal">
+        <div class="edu-badge">2023 – Present</div>
+        <div class="edu-icon"><i class="bx bxs-school"></i></div>
+        <h3>B.Tech in Computer Science &amp; Engineering</h3>
+        <h4>Gyanmanjari Innovative University (GMIU)</h4>
+        <p class="edu-gpa">CGPA: <span>8.21 / 10</span></p>
+        <p class="edu-desc">
+          Core specialization in Data Structures &amp; Algorithms, Operating Systems, Database Management Systems, Computer Vision, and Software Engineering. Recipient of the GMIU Ratna Award for Technical Excellence (2024–25).
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== EXPERIENCE & LEADERSHIP SECTION ==================== -->
+  <section class="experience" id="experience">
+    <h2 class="sub-title">Experience &amp; <span>Leadership</span></h2>
+
+    <div class="exp-tabs">
+      <button class="tab-btn active" data-tab="work-tab">Work Experience (4)</button>
+      <button class="tab-btn" data-tab="research-tab">Research Experience (2)</button>
+      <button class="tab-btn" data-tab="leadership-tab">Positions of Responsibility (5)</button>
+    </div>
+
+    <!-- Tab 1: Work Experience -->
+    <div class="tab-content active" id="work-tab">
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Jun 2026 – Present · Remote</div>
+          <div class="timeline-box">
+            <h3>MERN Stack Developer Intern</h3>
+            <h4>OriginEdge Technologies (Ongoing 3-Month Internship)</h4>
+            <div class="tech-tags">
+              <span>MongoDB</span><span>Express.js</span><span>React.js</span><span>Node.js</span>
+            </div>
+            <ul>
+              <li>Built 6+ full-stack and AI-enabled web applications including an AI Travel Planner, AI Code Reviewer, AI Interview Prep Platform, AI Study Notes Generator, personal portfolio, and website UI clones.</li>
+              <li>Developed a capstone AI vehicle-rental system using the MERN stack, strengthening frontend, backend, database, and REST API integration skills.</li>
+              <li>Authored multiple technical articles documenting development concepts, implementation approaches, and project learnings.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2026</div>
+          <div class="timeline-box">
+            <h3>Open-Source Contributor</h3>
+            <h4>Open Source Global Connect (OSGC)</h4>
+            <div class="tech-tags">
+              <span>Git</span><span>GitHub</span><span>Open Source</span><span>Collaborative Dev</span>
+            </div>
+            <ul>
+              <li>Contributed to open-source repositories through collaborative development, issue resolution, pull request reviews, and Git/GitHub-based workflows.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">June 2025 · Bhavnagar</div>
+          <div class="timeline-box">
+            <h3>Python &amp; Computer Vision Intern</h3>
+            <h4>KMS Solutions, Bhavnagar</h4>
+            <div class="tech-tags">
+              <span>Python</span><span>Flask</span><span>OpenCV</span><span>DeepFace</span><span>MySQL</span><span>SQLAlchemy</span>
+            </div>
+            <ul>
+              <li>Built a production-deployed Visitor Gate Pass System with real-time facial recognition (DeepFace + OpenCV), automating entry/exit logging for 50+ concurrent visitor records via a Flask REST backend.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">June 2024 · Bhavnagar</div>
+          <div class="timeline-box">
+            <h3>Node.js &amp; React.js Developer Intern</h3>
+            <h4>Azziptech, Bhavnagar</h4>
+            <div class="tech-tags">
+              <span>React.js</span><span>Node.js</span><span>Express.js</span><span>MySQL</span>
+            </div>
+            <ul>
+              <li>Developed full-stack web applications using Node.js and React.js, contributing to RESTful backend functionality and responsive UI development.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab 2: Research Experience -->
+    <div class="tab-content" id="research-tab">
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2024 · IIT Madras</div>
+          <div class="timeline-box">
+            <h3>Research Contributor</h3>
+            <h4>AVASYA Research Labs, IIT Madras</h4>
+            <div class="tech-tags">
+              <span>AI-Robotics</span><span>Satellite Tracking</span><span>Payload Controls</span><span>Autonomous Drones</span>
+            </div>
+            <ul>
+              <li>Contributed to AI-integrated payload controls, satellite-tracking algorithms, and onboard automation.</li>
+              <li>Assisted in autonomous drone design, stabilization, and mission planning, exploring AI-robotics integration.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2025 · GMIU</div>
+          <div class="timeline-box">
+            <h3>AI Systems Research Contributor</h3>
+            <h4>Research &amp; Development Cell, GMIU</h4>
+            <div class="tech-tags">
+              <span>Agentic AI</span><span>Automated Testing</span><span>Software QA</span>
+            </div>
+            <ul>
+              <li>Worked on Agentic AI architecture for an Automated Test Generation Platform for Software Testing Systems.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab 3: Positions of Responsibility -->
+    <div class="tab-content" id="leadership-tab">
+      <div class="leadership-grid">
+        <div class="lead-card reveal">
+          <span class="lead-date">March 2026 – Present</span>
+          <h3>Secretary</h3>
+          <h4>AVASYA Society, IIT Madras</h4>
+          <p>Led society sub-departments and coordinated technical events, workshops, speaker outreach, and execution across student teams.</p>
+        </div>
+
+        <div class="lead-card reveal">
+          <span class="lead-date">January 2026</span>
+          <h3>Event Head, SDC-3.0</h3>
+          <h4>SAAVAN'25, IIT Madras</h4>
+          <p>Handled technical communication, event ideation, problem-statement framing, hosting, and mentoring participating juniors.</p>
+        </div>
+
+        <div class="lead-card reveal">
+          <span class="lead-date">2024 – Present</span>
+          <h3>Co-Founder</h3>
+          <h4>KrishiMitra Startup, GMIU Startup Cell</h4>
+          <p>Co-founded KrishiMitra under the GMIU Startup Cell, developing an AI-powered precision-agriculture solution integrating drone, rover, and computer vision into a progressive web app.</p>
+        </div>
+
+        <div class="lead-card reveal">
+          <span class="lead-date">2025</span>
+          <h3>Coordinator, Core Technical Team</h3>
+          <h4>Paradox 2025, IIT Madras</h4>
+          <p>Served as Marketing, Multimedia, and Event POC, coordinating stakeholders and supporting fest-wide event execution.</p>
+        </div>
+
+        <div class="lead-card reveal">
+          <span class="lead-date">2025</span>
+          <h3>PR &amp; Outreach Manager</h3>
+          <h4>WebOps, Kanha House, IIT Madras</h4>
+          <p>Managed digital outreach, student engagement campaigns, and community communications for Kanha House WebOps.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SKILLS SECTION ==================== -->
+  <section class="skills" id="skills">
+    <h2 class="sub-title">My <span>Skills</span></h2>
+
+    <div class="skills-wrapper">
+      <!-- Left Column: Technical Bars -->
+      <div class="container1 reveal">
+        <h1 class="heading1">Technical Skills</h1>
+        <div class="Technical-bars">
+          <div class="bar">
+            <i style="color:#c95d2e" class="bx bxl-html5"></i>
+            <div class="info"><span>HTML5, CSS3, Bootstrap &amp; Tailwind CSS</span></div>
+            <div class="progress-line html"><span data-width="95%"></span></div>
+          </div>
+
+          <div class="bar">
+            <i style="color:#b0bc1e" class="bx bxl-javascript"></i>
+            <div class="info"><span>JavaScript (ES6+), TypeScript &amp; React.js</span></div>
+            <div class="progress-line javascript"><span data-width="90%"></span></div>
+          </div>
+
+          <div class="bar">
+            <i style="color:#68a063" class="bx bxl-nodejs"></i>
+            <div class="info"><span>Node.js, Express.js, Flask &amp; REST APIs</span></div>
+            <div class="progress-line node"><span data-width="88%"></span></div>
+          </div>
+
+          <div class="bar">
+            <i style="color:#c32ec9" class="bx bxl-python"></i>
+            <div class="info"><span>Python, C, C++, Java &amp; Data Structures</span></div>
+            <div class="progress-line python"><span data-width="92%"></span></div>
+          </div>
+
+          <div class="bar">
+            <i style="color:#00eeff" class="bx bx-brain"></i>
+            <div class="info"><span>AI/ML: TensorFlow, PyTorch, Scikit-learn, OpenCV, DeepFace</span></div>
+            <div class="progress-line aiml"><span data-width="86%"></span></div>
+          </div>
+
+          <div class="bar">
+            <i style="color:#4db33d" class="bx bxs-data"></i>
+            <div class="info"><span>Databases &amp; Tools: MySQL, MongoDB, SQLite, SQLAlchemy, Git, Linux</span></div>
+            <div class="progress-line db"><span data-width="85%"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Professional Radial Bars -->
+      <div class="container1 reveal">
+        <h1 class="heading1">Professional &amp; Core Domains</h1>
+        <div class="radial-bars">
+          <div class="radial-bar">
+            <svg viewBox="0 0 200 200">
+              <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+              <circle class="path path-1" cx="100" cy="100" r="80"></circle>
+            </svg>
+            <div class="percentage">92%</div>
+            <div class="text">Full-Stack Web</div>
+          </div>
+
+          <div class="radial-bar">
+            <svg viewBox="0 0 200 200">
+              <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+              <circle class="path path-2" cx="100" cy="100" r="80"></circle>
+            </svg>
+            <div class="percentage">88%</div>
+            <div class="text">AI / Computer Vision</div>
+          </div>
+
+          <div class="radial-bar">
+            <svg viewBox="0 0 200 200">
+              <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+              <circle class="path path-3" cx="100" cy="100" r="80"></circle>
+            </svg>
+            <div class="percentage">90%</div>
+            <div class="text">Problem Solving &amp; DSA</div>
+          </div>
+
+          <div class="radial-bar">
+            <svg viewBox="0 0 200 200">
+              <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+              <circle class="path path-4" cx="100" cy="100" r="80"></circle>
+            </svg>
+            <div class="percentage">95%</div>
+            <div class="text">Leadership &amp; Teamwork</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROJECTS SECTION ==================== -->
+  <section class="portfolio" id="projects">
+    <div class="main-text">
+      <h2>Latest <span>Projects</span></h2>
+    </div>
+
+    <div class="portfolio-content">
+      <!-- Project 1: TrekSphere -->
+      <div class="row reveal" data-project="treksphere">
+        <div class="project-visual viz-1">
+          <i class="bx bx-globe-alt"></i>
+          <span class="proj-tag">IIT Madras · Jun–Jul 2026</span>
+          <h3>TrekSphere</h3>
+          <p>Full-Stack Travel Booking &amp; AI Trip Planning Platform</p>
+        </div>
+        <div class="layer">
+          <h5>TrekSphere — Full-Stack Travel Platform</h5>
+          <p>
+            Role-based travel platform built with Flask, React.js, SQLAlchemy, SQLite, Bootstrap, Anthropic API, and Chart.js supporting user, staff, and admin workflows with curated expeditions.
+          </p>
+          <button class="layer-btn" onclick="openProjectModal('treksphere')" aria-label="View TrekSphere Details">
+            <i class="bx bx-link-external"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Project 2: Krishimitra -->
+      <div class="row reveal" data-project="krishimitra">
+        <div class="project-visual viz-2">
+          <i class="bx bx-leaf"></i>
+          <span class="proj-tag">Seed Funded · 2024–Present</span>
+          <h3>KrishiMitra AI</h3>
+          <p>AI Agricultural Drone + Autonomous Soil Rover</p>
+        </div>
+        <div class="layer">
+          <h5>KrishiMitra AI Agricultural Drone + Rover</h5>
+          <p>
+            Real-time crop disease detection (YOLOv5 + TensorFlow + OpenCV on Raspberry Pi) with autonomous soil analysis rover. Ranked 7th at IDE Bootcamp 2025 (100+ teams); presented at Robofest 4.0.
+          </p>
+          <button class="layer-btn" onclick="openProjectModal('krishimitra')" aria-label="View Krishimitra Details">
+            <i class="bx bx-link-external"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Project 3: ANAV -->
+      <div class="row reveal" data-project="anav">
+        <div class="project-visual viz-3">
+          <i class="bx bx-radar"></i>
+          <span class="proj-tag">ISRO Robotics Challenge 2025</span>
+          <h3>ANAV Navigation</h3>
+          <p>Autonomous Extreme-Terrain Robotics System</p>
+        </div>
+        <div class="layer">
+          <h5>ANAV — Autonomous Navigation System</h5>
+          <p>
+            Sensor fusion navigation combining IMU and Ultrasonic sensors on Raspberry Pi 4 in Python for obstacle detection and path-planning per ISRO Robotics Challenge specifications.
+          </p>
+          <button class="layer-btn" onclick="openProjectModal('anav')" aria-label="View ANAV Details">
+            <i class="bx bx-link-external"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Project 4: AI Resona -->
+      <div class="row reveal" data-project="resona">
+        <div class="project-visual viz-4">
+          <i class="bx bx-microphone"></i>
+          <span class="proj-tag">AI Assistant · 2025</span>
+          <h3>AI Resona</h3>
+          <p>AI-Driven Conversational Voice Assistant</p>
+        </div>
+        <div class="layer">
+          <h5>AI Resona — Voice Assistant</h5>
+          <p>
+            Python-based conversational assistant combining environmental intelligence, personalized interaction, and a human-like visual interface.
+          </p>
+          <button class="layer-btn" onclick="openProjectModal('resona')" aria-label="View AI Resona Details">
+            <i class="bx bx-link-external"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Project 5: Visitor Gate Pass System -->
+      <div class="row reveal" data-project="gatepass">
+        <div class="project-visual viz-5">
+          <i class="bx bx-face"></i>
+          <span class="proj-tag">Production Deployed · 2025</span>
+          <h3>Smart Gate Pass</h3>
+          <p>Real-Time Facial Recognition Security System</p>
+        </div>
+        <div class="layer">
+          <h5>Visitor Gate Pass System (KMS Solutions)</h5>
+          <p>
+            Production-deployed facial recognition system built with DeepFace, OpenCV, Flask REST API, and MySQL automating entry/exit logging for 50+ concurrent visitor records.
+          </p>
+          <button class="layer-btn" onclick="openProjectModal('gatepass')" aria-label="View Gate Pass Details">
+            <i class="bx bx-link-external"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Project 6: AI Vehicle Rental & MERN Suite -->
+      <div class="row reveal" data-project="mernsuite">
+        <div class="project-visual viz-6">
+          <i class="bx bx-car"></i>
+          <span class="proj-tag">MERN Stack · 2026</span>
+          <h3>AI Vehicle Rental</h3>
+          <p>Capstone MERN Platform &amp; AI Web Apps Suite</p>
+        </div>
+        <div class="layer">
+          <h5>Capstone AI Vehicle Rental &amp; AI App Suite</h5>
+          <p>
+            Full-stack MERN capstone system alongside an AI Code Reviewer, AI Interview Prep Platform, AI Study Notes Generator, and AI Travel Planner.
+          </p>
+          <button class="layer-btn" onclick="openProjectModal('mernsuite')" aria-label="View MERN Suite Details">
+            <i class="bx bx-link-external"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ACHIEVEMENTS & CERTIFICATIONS SECTION ==================== -->
+  <section class="achievements" id="achievements">
+    <h2 class="sub-title">Achievements &amp; <span>Certifications</span></h2>
+
+    <div class="ach-cert-container">
+      <!-- Scholastic Achievements -->
+      <div class="ach-column reveal">
+        <h3 class="col-heading"><i class="bx bxs-trophy"></i> Scholastic Achievements</h3>
+        <div class="ach-list">
+          <div class="ach-item">
+            <span class="ach-bullet"><i class="bx bx-medal"></i></span>
+            <div>
+              <h4>Top 40 Teams — Tetrathon 2026</h4>
+              <p>Selected among the top 40 competing teams nationwide.</p>
+            </div>
+          </div>
+
+          <div class="ach-item">
+            <span class="ach-bullet"><i class="bx bx-medal"></i></span>
+            <div>
+              <h4>Top 1000 Teams — Odoo Hackathon 2026 &amp; Finalist, Odoo-LDCE Hackathon 2026</h4>
+              <p>Qualified for Odoo Hackathon finals and reached finale stage at Odoo-LDCE.</p>
+            </div>
+          </div>
+
+          <div class="ach-item">
+            <span class="ach-bullet"><i class="bx bx-award"></i></span>
+            <div>
+              <h4>GMIU Ratna Award for Technical Excellence (2024–25)</h4>
+              <p>Recognized by Gyanmanjari Innovative University for outstanding technical innovation.</p>
+            </div>
+          </div>
+
+          <div class="ach-item">
+            <span class="ach-bullet"><i class="bx bx-rocket"></i></span>
+            <div>
+              <h4>7th Position at IDE Bootcamp 2025 &amp; Seed Funding at Innovation Ignite</h4>
+              <p>Ranked 7th out of 100+ teams with KrishiMitra and secured seed funding.</p>
+            </div>
+          </div>
+
+          <div class="ach-item">
+            <span class="ach-bullet"><i class="bx bx-bulb"></i></span>
+            <div>
+              <h4>National Innovation Showcases</h4>
+              <p>Presented projects at Robofest 4.0, The Innovator's Challenge 2024, and Vision 2030.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certifications Preview + Dedicated Page Link -->
+      <div class="cert-column reveal">
+        <div class="cert-header-flex">
+          <h3 class="col-heading"><i class="bx bxs-certification"></i> Featured Certifications</h3>
+          <a href="certificates.html" class="btn-vault">
+            <i class="bx bx-folder-open"></i> Open Full Certificate Vault &amp; Uploader
+          </a>
+        </div>
+
+        <div class="cert-cards-preview" id="certPreviewGrid">
+          <!-- Populated dynamically from js/data.js -->
+        </div>
+
+        <div class="vault-callout">
+          <i class="bx bx-cloud-upload"></i>
+          <div>
+            <h4>Have more certificates to showcase?</h4>
+            <p>Open the dedicated <strong>Certificate Vault Page</strong> to view all credentials, filter by issuer, or upload new certificate images &amp; PDFs.</p>
+          </div>
+          <a href="certificates.html" class="btn-box small-btn">Go to Certificates Page</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT SECTION ==================== -->
+  <section class="contact" id="contact">
+    <div class="contact-text reveal">
+      <h2>Contact <span>Me</span></h2>
+      <h4>Let's Work Together</h4>
+      <p>
+        I'm actively open to Software Engineering, Full-Stack Development, and AI/ML internships, research collaborations, and hackathon teams. Feel free to reach out directly or send a message using the form!
+      </p>
+
+      <div class="contact-list">
+        <li><i class="bx bxs-send"></i> kavisha.kapoor@example.com</li>
+        <li><i class="bx bxs-phone"></i> +91-7069123155</li>
+        <li><i class="bx bxs-map"></i> Gujarat / IIT Madras, India</li>
+      </div>
+
+      <div class="contact-icons">
+        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+        <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+        <a href="https://hackerrank.com" target="_blank" rel="noopener" aria-label="HackerRank"><i class="bx bx-code-alt"></i></a>
+        <a href="mailto:kavisha.kapoor@example.com" aria-label="Email"><i class="bx bxl-gmail"></i></a>
+      </div>
+    </div>
+
+    <div class="contact-form reveal">
+      <form id="contactForm" novalidate>
+        <div class="input-group">
+          <input type="text" id="contactName" placeholder="Enter Your Name" required />
+          <small class="error-msg" id="nameError"></small>
+        </div>
+
+        <div class="input-group">
+          <input type="email" id="contactEmail" placeholder="Enter Your Email" required />
+          <small class="error-msg" id="emailError"></small>
+        </div>
+
+        <div class="input-group">
+          <input type="text" id="contactSubject" placeholder="Enter Your Subject" required />
+          <small class="error-msg" id="subjectError"></small>
+        </div>
+
+        <div class="input-group">
+          <textarea id="contactMessage" cols="40" rows="8" placeholder="Enter Your Message" required></textarea>
+          <small class="error-msg" id="messageError"></small>
+        </div>
+
+        <button type="submit" class="send">Submit Message</button>
+        <div class="form-status" id="formStatus"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="last-text">
+    <p>Developed with <i class="bx bxs-heart" style="color:var(--main-color)"></i> by Kavisha Kapoor © 2026 · Built with HTML, CSS &amp; JavaScript</p>
+    <a href="#home" class="top" aria-label="Back to top"><i class="bx bx-up-arrow-alt"></i></a>
+  </footer>
+
+  <!-- ==================== MODALS ==================== -->
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeModal('projectModal')"><i class="bx bx-x"></i></button>
+      <div id="projectModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Resume Preview & Download Modal -->
+  <div class="modal-backdrop" id="resumeModal">
+    <div class="modal-card modal-large">
+      <button class="modal-close" onclick="closeModal('resumeModal')"><i class="bx bx-x"></i></button>
+      <div class="modal-header-bar">
+        <h3><i class="bx bxs-file-pdf"></i> Kavisha Kapoor — Curriculum Vitae</h3>
+        <button class="btn-box small-btn" id="printResumeBtn"><i class="bx bx-printer"></i> Print / Save as PDF</button>
+      </div>
+      <div class="resume-sheet" id="resumeSheetContent">
+        <!-- Populated dynamically by js/resume.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Modular JavaScript Files -->
+  <script src="js/data.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/modals.js"></script>
+  <script src="js/resume.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>

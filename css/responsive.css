@@ -1,0 +1,76 @@
+/* =========================================================
+   RESPONSIVE BREAKPOINTS
+   ========================================================= */
+@media (max-width: 1080px) {
+  section {
+    padding: 90px 5% 60px;
+  }
+  .header {
+    padding: 15px 5%;
+  }
+  .skills-wrapper,
+  .ach-cert-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 860px) {
+  #menu-icon {
+    display: block;
+  }
+
+  .navbar {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: var(--second-bg-color);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px 6%;
+    gap: 16px;
+    border-bottom: 1px solid var(--card-border);
+    display: none;
+  }
+
+  .navbar.open {
+    display: flex;
+  }
+
+  .home {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding-top: 110px;
+  }
+
+  .social-media,
+  .hero-cta-group {
+    justify-content: center;
+  }
+
+  .about,
+  .contact {
+    grid-template-columns: 1fr;
+  }
+
+  .glowing-circle {
+    width: 280px;
+    height: 280px;
+  }
+  .glowing-circle::after {
+    width: 264px;
+    height: 264px;
+  }
+  .image-box {
+    width: 250px;
+    height: 250px;
+  }
+}
+
+@media (max-width: 520px) {
+  .about-highlights,
+  .cert-cards-preview,
+  .radial-bars {
+    grid-template-columns: 1fr;
+  }
+}

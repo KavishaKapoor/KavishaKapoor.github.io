@@ -1,0 +1,182 @@
+/* =========================================================
+   REUSABLE BUTTONS, GLOWING PORTRAIT CIRCLE & BADGES
+   ========================================================= */
+.btn-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 26px;
+  background: var(--main-color);
+  border-radius: 40px;
+  font-size: 15px;
+  color: #081b29;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+  border: 2px solid var(--main-color);
+  cursor: pointer;
+  box-shadow: 0 0 12px rgba(0, 238, 255, 0.45);
+  transition: 0.3s ease;
+}
+
+.btn-box:hover {
+  box-shadow: 0 0 10px var(--main-color), 0 0 30px var(--main-color);
+  transform: translateY(-2px);
+}
+
+.btn-box.btn-outline {
+  background: transparent;
+  color: var(--main-color);
+  box-shadow: none;
+}
+
+.btn-box.btn-outline:hover {
+  background: var(--main-color);
+  color: #081b29;
+  box-shadow: 0 0 22px var(--main-color);
+}
+
+.btn-box.btn-secondary {
+  background: var(--card-bg);
+  color: var(--text-color);
+  border-color: var(--card-border);
+  box-shadow: none;
+}
+
+.btn-box.btn-secondary:hover {
+  border-color: var(--main-color);
+  color: var(--main-color);
+}
+
+.btn-box.small-btn {
+  padding: 9px 18px;
+  font-size: 13.5px;
+}
+
+.theme-toggle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1.5px solid var(--main-color);
+  background: transparent;
+  color: var(--main-color);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.theme-toggle:hover {
+  background: var(--main-color);
+  color: #081b29;
+  box-shadow: 0 0 15px var(--main-color);
+}
+
+.btn-resume-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 30px;
+  background: var(--main-color);
+  color: #081b29;
+  font-weight: 600;
+  font-size: 13.5px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-resume-nav:hover {
+  box-shadow: 0 0 18px var(--main-color);
+}
+
+/* Glowing Cyan-Magenta Portrait Ring */
+.glowing-circle {
+  position: relative;
+  width: 360px;
+  height: 360px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.glowing-circle.small-circle {
+  width: 310px;
+  height: 310px;
+}
+
+.glowing-circle span {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #00eeff, #ff007f, #8a2be2, #00eeff);
+  border-radius: 50%;
+  animation: rotateRing 7s linear infinite;
+}
+
+.glowing-circle span:nth-child(1) {
+  filter: blur(22px);
+  opacity: 0.85;
+}
+
+.glowing-circle::after {
+  content: '';
+  position: absolute;
+  width: 342px;
+  height: 342px;
+  background: var(--bg-color);
+  border-radius: 50%;
+}
+
+.glowing-circle.small-circle::after {
+  width: 294px;
+  height: 294px;
+}
+
+.image-box {
+  position: relative;
+  width: 326px;
+  height: 326px;
+  border-radius: 50%;
+  z-index: 2;
+  overflow: hidden;
+  border: 3px solid rgba(255, 255, 255, 0.15);
+}
+
+.small-circle .image-box {
+  width: 280px;
+  height: 280px;
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photo-edit-badge {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(5, 17, 41, 0.86);
+  color: #00eeff;
+  border: 1px solid #00eeff;
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.image-box:hover .photo-edit-badge {
+  opacity: 1;
+}
