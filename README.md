@@ -34,7 +34,4 @@ kavisha-portfolio/
     └── certificates/           # Place local certificate PNG/JPG/PDF files here
 ```
 
-## How to Run
-1. Extract the ZIP archive.
-2. Open `index.html` directly in any browser (or serve with VS Code Live Server).
-3. Click **Certificate Vault** in the hero or Achievements section to open `certificates.html` as a separate dedicated page.
+
